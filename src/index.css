@@ -30,6 +30,10 @@ body {
   background-position: center;
 }
 
+*:disabled {
+  pointer-events: none;
+}
+
 header {
   margin: 2rem 0;
   text-align: center;
